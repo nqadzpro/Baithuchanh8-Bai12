@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <script>
+        let numbers = Number(prompt("Nhập n số nguyên tố cần in: "));
+        if (!Number.isFinite(numbers||numbers<=0)) {
+            alert("Dữ liệu nhập vào không hợp lệ")
+        }
+        else {
+            let count=0;
+            let N=2;
+            while (count<numbers) {
+                let isprime = true;
+                let i=2;
+                while (i<=Math.sqrt(N)) {
+                    if (N%i===0) {
+                        isprime = false;
+                        break;
+                    }
+                    i++;
+                }
+                if (isprime) {
+                    document.write(N + "<br>");
+                    count ++;
+                }
+                N++;
+            }
+        }
+    </script>
+</body>
+</html>
